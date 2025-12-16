@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Desa</title>
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        /* NAVBAR */
+        header {
+            background: #0d6efd;
+            padding: 15px 0;
+        }
+
+        .navbar {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar .logo {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* JUDUL */
+        .title {
+            text-align: center;
+            padding: 30px 10px 10px;
+        }
+
+        .title h1 {
+            color: #0d6efd;
+            margin-bottom: 10px;
+        }
+
+        .title p {
+            color: #555;
+        }
+
+        /* MAP CONTAINER */
+        .map-wrapper {
+            width: 90%;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .map-header {
+            background: #0d6efd;
+            color: #fff;
+            padding: 12px 20px;
+            font-weight: bold;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        /* INFO */
+        .map-info {
+            padding: 20px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0d6efd;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .map-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">SumpiuhTour.</div>
+            <ul>
+                 <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="peta-desa.html">Peta Desa</a></li>
+                <li><a href="peta-kecamatan.html">Peta Kecamatan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- JUDUL -->
+    <section class="title">
+        <h1>Peta Wilayah Desa</h1>
+        <p>Peta administrasi dan batas wilayah desa berbasis QGIS</p>
+    </section>
+
+    <!-- MAP -->
+    <section class="map-wrapper">
+        <div class="map-header">Peta Desa Interaktif</div>
+
+        <!--
+            GANTI src iframe DENGAN:
+            - file hasil export QGIS (HTML)
+            - atau URL WebGIS (GeoServer / qgis2web)
+        -->
+        <iframe
+            class="map-container"
+            src="desa.html"
+            loading="lazy">
+        </iframe>
+
+        <div class="map-info">
+            <p>
+                Peta ini menampilkan batas wilayah desa, jalan, dan fasilitas umum.
+                Data diproses menggunakan QGIS dan disajikan dalam bentuk peta web.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Website Desa. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

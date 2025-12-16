@@ -1,0 +1,1 @@
+var json_kuburan_15 = {"type":"FeatureCollection","name":"kuburan_15","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Makam Benda"},"geometry":{"type":"Point","coordinates":[109.36610082282958,-7.608736038692507]}}]}

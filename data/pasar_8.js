@@ -1,0 +1,1 @@
+var json_pasar_8 = {"type":"FeatureCollection","name":"pasar_8","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"pasar"},"geometry":{"type":"Point","coordinates":[109.360729439516575,-7.61449559040114]}}]}

@@ -1,0 +1,1 @@
+var json_lapangan_10 = {"type":"FeatureCollection","name":"lapangan_10","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Lapangan Kusuma"},"geometry":{"type":"Point","coordinates":[109.364391154219703,-7.607796042019586]}}]}
